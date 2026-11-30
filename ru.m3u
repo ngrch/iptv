@@ -730,28 +730,14 @@ https://stream8.cinerama.uz/1415/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Nano Нано
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 
-#EXTINF:-1 group-title="Спорт", Матч! Арена
-http://31.210.208.171:8080/match_arena/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Спорт", Матч! Страна
-http://stream.mcquack.net/143/index.m3u8
 #EXTINF:-1 group-title="Спорт", Матч! Планета
 https://stream8.cinerama.uz/1243/index.m3u8
-#EXTINF:-1 group-title="Спорт", Матч! Футбол 2
-http://stream.mcquack.net/142/index.m3u8
 #EXTINF:-1 group-title="Спорт", Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 group-title="Спорт", Матч! Футбол 3 (2)
 http://176.100.46.245:90/matchfootball3/index.m3u8
 #EXTINF:-1 group-title="Спорт", Матч! Боец
 http://stream.mcquack.net/112/index.m3u8
-#EXTINF:-1 group-title="Спорт", Матч! Игра
-http://stream.mcquack.net/188/index.m3u8
-#EXTINF:-1 group-title="Спорт", Матч! Премьер
-http://stream.mcquack.net/193/index.m3u8
-#EXTINF:-1 group-title="Спорт", Удар Udar
-http://5.188.159.128:8070/udar/index.m3u8
-#EXTINF:-1 group-title="Спорт", Удар Udar (2)
-http://stream.mcquack.net/279/index.m3u8
 #EXTINF:-1 group-title="Спорт", Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https
 #EXTINF:-1 group-title="Спорт", Волейбол (2)
@@ -762,14 +748,8 @@ http://178.134.1.158:8081/eurosport/index.m3u8
 https://stream8.cinerama.uz/1452/index.m3u8
 #EXTINF:-1 group-title="Спорт", Setanta Sports 1
 https://stream8.cinerama.uz/1263/index.m3u8
-#EXTINF:-1 group-title="Спорт", Setanta Sports 1 (2)
-http://stream.mcquack.net/234/index.m3u8
 #EXTINF:-1 group-title="Спорт", Setanta Sports 2
 https://stream8.cinerama.uz/1264/index.m3u8
-#EXTINF:-1 group-title="Спорт", Setanta Sports 2 (2)
-http://stream.mcquack.net/235/index.m3u8
-#EXTINF:-1 group-title="Спорт", Sport 1 Baltic
-http://stream.mcquack.net/461/index.m3u8
 #EXTINF:-1 group-title="Спорт", Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8
 #EXTINF:-1 group-title="Спорт", Старт Баскет
@@ -780,20 +760,12 @@ https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Спорт", Viju+ Sport
 https://stream8.cinerama.uz/1229/index.m3u8
-#EXTINF:-1 group-title="Спорт", Viju+ Sport (2)
-http://stream.mcquack.net/333/index.m3u8
 #EXTINF:-1 group-title="Спорт", MMA
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 group-title="Спорт", MMA (2)
 https://stream8.cinerama.uz/1226/index.m3u8
 #EXTINF:-1 group-title="Спорт", КХЛ KHL 
 https://stream8.cinerama.uz/1422/index.m3u8
-#EXTINF:-1 group-title="Спорт", КХЛ KHL (2)
-http://176.118.197.101/KHL/index.m3u8
-#EXTINF:-1 group-title="Спорт", КХЛ KHL Prime
-http://stream.mcquack.net/178/index.m3u8
-#EXTINF:-1 group-title="Спорт", КХЛ KHL Prime (2)
-https://fs.uplink.kz/khl_prime/index.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Спорт", Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Спорт", Trace Sport Stars
@@ -806,58 +778,54 @@ https://cdn.ntv.ru/th_style/index.m3u8
 #EXTINF:-1 group-title="Мода и стиль", Fashion
 https://stream8.cinerama.uz/1053/index.m3u8
 #EXTINF:-1 group-title="Мода и стиль", Fashion (2)
-https://lbgo.bozztv.com/07/ushba93/index.m3u8
-#EXTINF:-1 group-title="Мода и стиль", Fashion (3)
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 #EXTINF:-1 group-title="Мода и стиль", World Fashion
-http://live-3.otcnet.ru/wfcrus/index.m3u8
-#EXTINF:-1 group-title="Мода и стиль", World Fashion (2)
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
 #EXTINF:-1 group-title="Мода и стиль", Luxury
 https://s1.tv-nano.com/Luxury_rec/video.m3u8
 
 #EXTINF:-1 group-title="Кинозалы", Шоу Бенни Хилла
-https://lbgo.bozztv.com/07/ushba62/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Мистер Бин
-https://lbgo.bozztv.com/07/ushba45/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision
-https://lbgo.bozztv.com/07/ushba-rvision/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvision/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision Motor
-https://lbgo.bozztv.com/07/ushba-rvisionmotor/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision Кинопанорама
-https://lbgo.bozztv.com/07/ushba-rvisionkinopanorama/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision Movies
-https://lbgo.bozztv.com/07/ushba-rvisionmovies/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision Classic
-https://lbgo.bozztv.com/07/ushba-rvisionclassic/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 1
-https://lbgo.bozztv.com/07/ushba82/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba82/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1 group-title="Кинозалы", 100% Классика
