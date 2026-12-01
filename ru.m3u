@@ -845,8 +845,8 @@ https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
 #EXTINF:-1 group-title="Кинозалы", 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
 
-#EXTINF:-1 group-title="Кинозалы Kinowalk", Disney XD
-https://kinowalk.hopto.org/disneyxd_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Disney
+https://kinowalk.hopto.org/kanaldisneyonline_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", JTX
 https://kinowalk.hopto.org/jtxonline_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", FoxKids
@@ -887,16 +887,12 @@ https://kinowalk.hopto.org/selecaotv1_live
 https://kinowalk.hopto.org/serialtv_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Serial4u
 https://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk", Киноужас
-https://kinowalk.hopto.org/kinouzhas_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Alex.Films
 https://kinowalk.hopto.org/alex.films_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Первый ряд
 https://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Baragozz
 https://kinowalk.hopto.org/baragozz_tv_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk", Кассета
-https://kinowalk.hopto.org/kasseta_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Мы из 90-х
 https://kinowalk.hopto.org/miiz90x_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Aisman
@@ -923,8 +919,6 @@ https://kinowalk.hopto.org/topmoment_live
 https://kinowalk.hopto.org/topmomentlive_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Назад в СССР
 https://kinowalk.hopto.org/backtotheussr_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk", InMuNa
-https://kinowalk.hopto.org/inmuna_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", VHS кино
 https://kinowalk.hopto.org/and7610_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Cinema Time
@@ -953,8 +947,6 @@ https://kinowalk.hopto.org/ostorozhnomodern2_live
 https://kinowalk.hopto.org/ddator_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", MAX
 https://kinowalk.hopto.org/maximum_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk", NEZABUDKA
-https://kinowalk.hopto.org/nezabudka_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", FRXNKL1N
 https://kinowalk.hopto.org/frxnkl1n_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Кладовая Фильмов
@@ -965,8 +957,6 @@ https://kinowalk.hopto.org/re_boot_live
 https://kinowalk.hopto.org/witch_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Мир Ехо
 https://kinowalk.hopto.org/mirdobro_live
-#EXTINF:-1 group-title="Кинозалы Kinowalk", film4khdLIVE
-https://kinowalk.hopto.org/film4khdclub_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Эра VHS
 https://kinowalk.hopto.org/vhs90s_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", АPRICUS
@@ -979,6 +969,30 @@ https://kinowalk.hopto.org/filmscope_live
 https://kinowalk.hopto.org/durkalive_live
 #EXTINF:-1 group-title="Кинозалы Kinowalk", Kira_freak
 https://kinowalk.hopto.org/kirafreak_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Фильмы и сериалы
+https://kinowalk.hopto.org/id582512126_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Romeo
+https://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Егор Егорыч
+https://kinowalk.hopto.org/yegor_yegorych_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", BOH
+https://kinowalk.hopto.org/boh_music_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", LifeZ
+https://kinowalk.hopto.org/zhekos_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", МилаШ
+https://kinowalk.hopto.org/milah_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", NeoVision
+https://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Tyty
+https://kinowalk.hopto.org/tytytv_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", FilmsSerialsEveryDay
+https://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", VHS Store
+https://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Паранормальный архив
+https://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1 group-title="Кинозалы Kinowalk", Все в одном
+https://kinowalk.hopto.org/vb-all-in-one_live
 
 #EXTINF:-1 group-title="Кинозалы Catcast", Кино 1 International
 https://kino-1.catcast.tv/content/38617/index.m3u8
