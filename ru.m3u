@@ -605,13 +605,6 @@ https://stream8.cinerama.uz/1406/index.m3u8
 #EXTINF:-1 group-title="Детские", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 
-#EXTINF:-1 group-title="Музыкальные" tvg-id="ru-tv" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-id="ru-tv" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ (2)
-https://stream8.cinerama.uz/1202/index.m3u8
-#EXTINF:-1 group-title="Музыкальные" tvg-id="ru-tv" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ (3)
-http://s7.merlive.am/RUTV/index.m3u8
-
 #EXTINF:-1 group-title="Новости" tvg-id="moskva-24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png", Москва 24 (М24)
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="mir-24" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png", Мир 24
@@ -736,8 +729,6 @@ https://stream8.cinerama.uz/1243/index.m3u8
 http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 group-title="Спорт", Матч! Футбол 3 (2)
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1 group-title="Спорт", Матч! Боец
-http://stream.mcquack.net/112/index.m3u8
 #EXTINF:-1 group-title="Спорт", Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https
 #EXTINF:-1 group-title="Спорт", Волейбол (2)
@@ -783,6 +774,65 @@ https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
 #EXTINF:-1 group-title="Мода и стиль", Luxury
 https://s1.tv-nano.com/Luxury_rec/video.m3u8
+
+#EXTINF:-1 group-title="Авто", Авто Плюс
+https://stream8.cinerama.uz/1036/index.m3u8
+#EXTINF:-1 group-title="Авто", Авто 24
+https://stream8.cinerama.uz/1430/index.m3u8
+#EXTINF:-1 group-title="Авто", Авто 24 (2)
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 group-title="Авто", Драйв
+https://stream8.cinerama.uz/1421/index.m3u8
+
+#EXTINF:-1 group-title="Природа и животные", National Geographic
+https://stream8.cinerama.uz/1041/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", National Geographic Wild
+https://stream8.cinerama.uz/1042/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", ZooПарк Зоопарк
+https://stream8.cinerama.uz/1417/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", Живая Планета
+https://stream8.cinerama.uz/1250/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", Живая природа
+https://stream8.cinerama.uz/1411/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", Animal Planet
+https://stream8.cinerama.uz/1043/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", В мире животных
+https://stream8.cinerama.uz/1404/index.m3u8
+#EXTINF:-1 group-title="Природа и животные", Домашние Животные
+https://stream8.cinerama.uz/1426/index.m3u8
+
+#EXTINF:-1 group-title="Охота и рыбалка", 555 Hunt Fishing TV
+http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
+#EXTINF:-1 group-title="Охота и рыбалка", Дикая охота
+https://stream8.cinerama.uz/1412/index.m3u8
+#EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов
+https://stream8.cinerama.uz/1413/index.m3u8
+#EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов Int.
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
+#EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка
+https://stream8.cinerama.uz/1038/index.m3u8
+#EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка (2)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="Охота и рыбалка", Дикий
+https://stream8.cinerama.uz/1230/index.m3u8
+
+#EXTINF:-1 group-title="Здоровье и фитнес", Здоровое
+https://stream8.cinerama.uz/1428/index.m3u8
+#EXTINF:-1 group-title="Здоровье и фитнес", Тонус
+http://194.143.148.28/Mir24/index.m3u8
+#EXTINF:-1 group-title="Здоровье и фитнес", Живи!
+https://stream8.cinerama.uz/1419/index.m3u8
+#EXTINF:-1 group-title="Здоровье и фитнес", Доктор
+https://stream8.cinerama.uz/1409/index.m3u8
+#EXTINF:-1 group-title="Здоровье и фитнес", Живи активно
+https://stream8.cinerama.uz/1405/index.m3u8
+
+#EXTINF:-1 group-title="Кулинария", Кухня
+https://stream8.cinerama.uz/1236/index.m3u8
+#EXTINF:-1 group-title="Кулинария", Kulinar
+https://api.alpaca.t62a.com/hls/9110/index.m3u8
+#EXTINF:-1 group-title="Кулинария", Joy Cook
+https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 
 #EXTINF:-1 group-title="Кинозалы", Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
@@ -1024,65 +1074,6 @@ https://cityeden.catcast.tv/content/47519/index.m3u8
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Catcast", Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
-
-#EXTINF:-1 group-title="Авто", Авто Плюс
-https://stream8.cinerama.uz/1036/index.m3u8
-#EXTINF:-1 group-title="Авто", Авто 24
-https://stream8.cinerama.uz/1430/index.m3u8
-#EXTINF:-1 group-title="Авто", Авто 24 (2)
-https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1 group-title="Авто", Драйв
-https://stream8.cinerama.uz/1421/index.m3u8
-
-#EXTINF:-1 group-title="Природа и животные", National Geographic
-https://stream8.cinerama.uz/1041/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", National Geographic Wild
-https://stream8.cinerama.uz/1042/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", ZooПарк Зоопарк
-https://stream8.cinerama.uz/1417/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Живая Планета
-https://stream8.cinerama.uz/1250/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Живая природа
-https://stream8.cinerama.uz/1411/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Animal Planet
-https://stream8.cinerama.uz/1043/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", В мире животных
-https://stream8.cinerama.uz/1404/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Домашние Животные
-https://stream8.cinerama.uz/1426/index.m3u8
-
-#EXTINF:-1 group-title="Охота и рыбалка", 555 Hunt Fishing TV
-http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Дикая охота
-https://stream8.cinerama.uz/1412/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов
-https://stream8.cinerama.uz/1413/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов Int.
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
-#EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка
-https://stream8.cinerama.uz/1038/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка (2)
-http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Дикий
-https://stream8.cinerama.uz/1230/index.m3u8
-
-#EXTINF:-1 group-title="Здоровье и фитнес", Здоровое
-https://stream8.cinerama.uz/1428/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Тонус
-http://194.143.148.28/Mir24/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Живи!
-https://stream8.cinerama.uz/1419/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Доктор
-https://stream8.cinerama.uz/1409/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Живи активно
-https://stream8.cinerama.uz/1405/index.m3u8
-
-#EXTINF:-1 group-title="Кулинария", Кухня
-https://stream8.cinerama.uz/1236/index.m3u8
-#EXTINF:-1 group-title="Кулинария", Kulinar
-https://api.alpaca.t62a.com/hls/9110/index.m3u8
-#EXTINF:-1 group-title="Кулинария", Joy Cook
-https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 
 #EXTINF:-1 group-title="Религиозные", Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
