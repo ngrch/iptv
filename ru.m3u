@@ -1020,16 +1020,10 @@ https://cityeden.catcast.tv/content/41331/index.m3u8
 https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Catcast", МедЗдрав
 https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 group-title="Кинозалы Catcast", Рецепты Гурмана
-https://cityeden.catcast.tv/content/47516/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Catcast", ТелеНовелла
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 group-title="Кинозалы Catcast", TVBoom
-https://kb.catcast.tv/content/49702/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Catcast", Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
-#EXTINF:-1 group-title="Кинозалы Catcast", HGTN
-https://v2.catcast.tv/content/34251/index.m3u8
 
 #EXTINF:-1 group-title="Авто", Авто Плюс
 https://stream8.cinerama.uz/1036/index.m3u8
@@ -1037,62 +1031,38 @@ https://stream8.cinerama.uz/1036/index.m3u8
 https://stream8.cinerama.uz/1430/index.m3u8
 #EXTINF:-1 group-title="Авто", Авто 24 (2)
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1 group-title="Авто", Авто 24 (3)
-http://stream.mcquack.net/78/index.m3u8
 #EXTINF:-1 group-title="Авто", Драйв
 https://stream8.cinerama.uz/1421/index.m3u8
 
 #EXTINF:-1 group-title="Природа и животные", National Geographic
 https://stream8.cinerama.uz/1041/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", National Geographic (2)
-http://stream.mcquack.net/116/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", National Geographic Wild
 https://stream8.cinerama.uz/1042/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", National Geographic Wild (2)
-http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
 #EXTINF:-1 group-title="Природа и животные", ZooПарк Зоопарк
 https://stream8.cinerama.uz/1417/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", Живая Планета
 https://stream8.cinerama.uz/1250/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Живая Планета (2)
-http://stream.mcquack.net/83/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", Живая природа
 https://stream8.cinerama.uz/1411/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Живая природа (2)
-http://stream.mcquack.net/225/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", Animal Planet
 https://stream8.cinerama.uz/1043/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", В мире животных
 https://stream8.cinerama.uz/1404/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", В мире животных (2)
-http://stream.mcquack.net/241/index.m3u8
 #EXTINF:-1 group-title="Природа и животные", Домашние Животные
 https://stream8.cinerama.uz/1426/index.m3u8
-#EXTINF:-1 group-title="Природа и животные", Трофей
-http://stream.mcquack.net/357/index.m3u8
 
 #EXTINF:-1 group-title="Охота и рыбалка", 555 Hunt Fishing TV
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
 #EXTINF:-1 group-title="Охота и рыбалка", Дикая охота
 https://stream8.cinerama.uz/1412/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Дикая охота (2)
-http://stream.mcquack.net/274/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Дикая рыбалка
-http://stream.mcquack.net/275/index.m3u8
 #EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов
 https://stream8.cinerama.uz/1413/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов (2)
-http://stream.mcquack.net/194/index.m3u8
 #EXTINF:-1 group-title="Охота и рыбалка", Охотник и рыболов Int.
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
 #EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка
 https://stream8.cinerama.uz/1038/index.m3u8
 #EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка (2)
-http://stream.mcquack.net/155/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Охота и рыбалка (4)
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Охота и рыбалка", Диалоги о рыбалке
-http://stream.mcquack.net/264/index.m3u8
 #EXTINF:-1 group-title="Охота и рыбалка", Дикий
 https://stream8.cinerama.uz/1230/index.m3u8
 
@@ -1104,25 +1074,15 @@ http://194.143.148.28/Mir24/index.m3u8
 https://stream8.cinerama.uz/1419/index.m3u8
 #EXTINF:-1 group-title="Здоровье и фитнес", Доктор
 https://stream8.cinerama.uz/1409/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Доктор (2)
-http://stream.mcquack.net/80/index.m3u8
-#EXTINF:-1 group-title="Здоровье и фитнес", Доктор (3)
-http://45.11.139.43:8555/doctor/index.m3u8
 #EXTINF:-1 group-title="Здоровье и фитнес", Живи активно
 https://stream8.cinerama.uz/1405/index.m3u8
 
 #EXTINF:-1 group-title="Кулинария", Кухня
 https://stream8.cinerama.uz/1236/index.m3u8
-#EXTINF:-1 group-title="Кулинария", Кухня (2)
-http://31.210.208.171:8080/kuhnya/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Кулинария", Кухня (3)
-http://stream.mcquack.net/179/index.m3u8
 #EXTINF:-1 group-title="Кулинария", Kulinar
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
 #EXTINF:-1 group-title="Кулинария", Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
-#EXTINF:-1 group-title="Кулинария", Food Network
-https://s7.merlive.am/FoodNetwork/index.m3u8
 
 #EXTINF:-1 group-title="Религиозные", Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
@@ -1138,8 +1098,6 @@ https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://glorystarplus.tv/BogBlagTV/index.m3u8
 #EXTINF:-1 group-title="Религиозные", Хузур
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 group-title="Религиозные", Вера 24
-https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Религиозные", TBN Baltia
 http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 #EXTINF:-1 group-title="Религиозные", Life TV
@@ -1150,29 +1108,21 @@ http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Региональные", Беларусь 1 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/index.m3u8
 #EXTINF:-1 group-title="Региональные", Беларусь 2 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/index.m3u8
 #EXTINF:-1 group-title="Региональные", Беларусь 3 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/index.m3u8
 #EXTINF:-1 group-title="Региональные", Беларусь 4 | Беларусь
 http://46.56.85.151:8080/0.m3u8
 #EXTINF:-1 group-title="Региональные", Беларусь 5 | Беларусь
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/index.m3u8
 #EXTINF:-1 group-title="Региональные", Беларусь 24 | Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24/index.m3u8
-#EXTINF:-1 group-title="Региональные", Беларусь 24 (2) | Беларусь
-http://ott-7.sevstar.net/belarus24/index.m3u8
-#EXTINF:-1 group-title="Региональные", Витебск | Беларусь
-https://ngtrk.dc.beltelecom.by/vtv/vitebsk.stream/index.m3u8
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24/index.m3u8
 #EXTINF:-1 group-title="Региональные", Первый информационный | Беларусь
 https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/index.m3u8
 #EXTINF:-1 group-title="Региональные", СТВ | Беларусь
-https://ngtrk.dc.beltelecom.by/ctv/ctv.stream/index.m3u8
-#EXTINF:-1 group-title="Региональные", СТВ (2) | Беларусь
 http://86.57.147.236/HLS/ctvby/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", ТВ-3 | Беларусь
-http://radio.tvs.by/TB-3/index.m3u8
 #EXTINF:-1 group-title="Региональные", Первый Крымский | Крым
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 #EXTINF:-1 group-title="Региональные", Миллет | Крым
@@ -1219,8 +1169,6 @@ https://www.omsk-kprf.ru/hls/stream.m3u8
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Омск ТВ (2) | Омск
 https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518&scheme=https
-#EXTINF:-1 group-title="Региональные", Первый городской | Омск
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_OMSK_1GORODSKOY/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Продвижение | Омск
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
 #EXTINF:-1 group-title="Региональные", 31 канал | Челябинск
@@ -1239,8 +1187,6 @@ http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/varian
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Енисей (2) | Красноярск
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_ENISEY/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Енисей (3) | Красноярск
-https://tshift-1.telecoma.tv/enisei/index.m3u8
 #EXTINF:-1 group-title="Региональные", ТВК | Красноярск
 http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
 #EXTINF:-1 group-title="Региональные", ТВК (2) | Красноярск
@@ -1443,8 +1389,6 @@ http://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_KRDAR_RBC-KRD/varia
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Сочи 24 (2) | Краснодарский край
 https://serv30.vintera.tv/sochi/sochi24_tv/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", Сочи Live | Краснодарский край
-http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", GLN 24 | Краснодарский край
 https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Лен ТВ 24 | Ленинградская область
@@ -1480,7 +1424,9 @@ https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Алмазный край (2) | Якутия
 https://stream.almaz-media.tv/hls/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", ННТВ | Нижегородская область
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R02_NNTV/variant.m3u8
+https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
+#EXTINF:-1 group-title="Региональные", ННТВ (2) | Нижегородская область
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146&scheme=https
 #EXTINF:-1 group-title="Региональные", К16 Саров | Нижегородская область
 https://serv25.vintera.tv/test/k16/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Саров 24 | Нижегородская область
@@ -1501,8 +1447,6 @@ https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Новый век | Тамбов
 https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Новый век (2) | Тамбов
-https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Tambov/hls/1280x720@2500/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", ОРТ Планета | Оренбург
 https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R03_ORTPLANET/variant.m3u8
 #EXTINF:-1 group-title="Региональные", ОТВ | Свердловская область
@@ -1513,8 +1457,6 @@ https://vd.obltv.ru/watch/air.m3u8
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Крик | Свердловская область
 https://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", Крик (2) | Свердловская область
-https://cdn-01.bonus-tv.ru/kriktv_edge/index.m3u8
 #EXTINF:-1 group-title="Региональные", 4 канал | Свердловская область
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Вектор | Свердловская область
@@ -1561,8 +1503,6 @@ https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
 http://stream.fastlnk.ru:88/Tverskojj_prospekt/index.m3u8
 #EXTINF:-1 group-title="Региональные", Первый Тульский | Тульская область
 http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Первый Тульский (2) | Тульская область
-http://5.164.24.83/tula/1tv_hi/index.m3u8
 #EXTINF:-1 group-title="Региональные", Первый Псковский | Псковская область
 https://live-3.otcnet.ru/pskov/index.m3u8
 #EXTINF:-1 group-title="Региональные", ЯПервый | Ярославская область
@@ -1571,8 +1511,6 @@ https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Городской телеканал | Ярославская область
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Городской телеканал (2) | Ярославская область
-https://gtk.tv/hls/gtyar.m3u8
 #EXTINF:-1 group-title="Региональные", Р40 | Ярославская область
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Первый областной | Орловская область
@@ -1614,10 +1552,8 @@ https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_KTVLUCH/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Сампо | Карелия
 http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Санкт-Петербург
-https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u88
 #EXTINF:-1 group-title="Региональные", Санкт-Петербург (2)
-https://live-topspb-geo.cdnvideo.ru/topspb-m4f/m4f-stream/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", Санкт-Петербург (3)
 https://edge-ekat1.teletarget.ru/stream/msk/tvspb/index.m3u8
 #EXTINF:-1 group-title="Региональные", Саратов 24 | Саратовская область
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
@@ -1633,8 +1569,6 @@ https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Губерния 33 | Владимирская область
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Муром | Владимирская область
-http://62.76.73.38/hls/stream.m3u8
 #EXTINF:-1 group-title="Региональные", ТКР | Рязань
 https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_TKP/variant.m3u8
 #EXTINF:-1 group-title="Региональные", ТКР (2) | Рязань
@@ -1675,8 +1609,6 @@ https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_YUGANSK/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Тивиком | Бурятия
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Тивиком (2) | Бурятия
-https://stream.trafjam.ru/tvcom/studio/index.m3u8
 #EXTINF:-1 group-title="Региональные", АТВ | Бурятия
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Аригус | Бурятия
@@ -1701,8 +1633,6 @@ http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
 http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Жизнь Глазова | Удмуртская Республика
 https://yellow.garant.tv/glazov24/stream.m3u8
-#EXTINF:-1 group-title="Региональные", УлПравда | Ульяновск
-https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R01_ULPRAVDA/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Репортер 73 | Ульяновск
 https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
 #EXTINF:-1 group-title="Региональные", ДимГрад 24 | Ульяновск
@@ -1743,22 +1673,12 @@ https://utv.iptv2022.com/index.m3u8
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Юрган | Коми
 https://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Ямал 1 | Ямало-Ненецкий АО
-https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_ARKTIKA24_URAL_YNF/variant.m3u8
 #EXTINF:-1 group-title="Региональные", Ямал | Ямало-Ненецкий АО
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Муравленко 24 | Ямало-Ненецкий АО
-https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MURAVLENKO_24/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Вестник Надыма | Ямало-Ненецкий АО
-https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VESTN_URAL_NAD/variant.m3u8
-#EXTINF:-1 group-title="Региональные", Импульс Севера | Ямало-Ненецкий АО
-https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R02_IMPULS_NBK/variant.m3u8
 #EXTINF:-1 group-title="Региональные", НТРК Магас | Ингушетия
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", МТРК | Казахстан
 https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
-#EXTINF:-1 group-title="Региональные", КТК | Казахстан
-https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Qazaqstan | Казахстан
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Qazaqstan (2) | Казахстан
@@ -1771,12 +1691,6 @@ https://stream8.cinerama.uz/1408/index.m3u8
 https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Рика | Казахстан
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", QazSport | Казахстан
-http://stream.mcquack.net/72/index.m3u8
-#EXTINF:-1 group-title="Региональные", QazSport (2) | Казахстан
-https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv
-#EXTINF:-1 group-title="Региональные", QazSport (3) | Казахстан
-https://fs.uplink.kz/qazsport_hd/index.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Региональные", Таврия | Херсонская область
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
 #EXTINF:-1 group-title="Региональные", За! | Запорожская область
@@ -1789,9 +1703,5 @@ http://212.42.117.34:8080/hls/OshTV.m3u8
 http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", ТСВ | Приднестровье
 https://tsv.md/stream/hls/tsv-online/index.m3u8
-#EXTINF:-1 group-title="Региональные", Солнечный | Узбекистан
-https://fl.biztv.media/stv_1080_bizstvvietfujeyrah/index.m3u8
 #EXTINF:-1 group-title="Региональные", Аист | Орехово-Зуево
 http://141.101.205.134:8080/hls/tvaist.m3u8
-#EXTINF:-1 group-title="Региональные", Кварц | Подольск
-http://109.94.1.3/25/index.m3u8
