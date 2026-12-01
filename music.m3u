@@ -282,10 +282,14 @@ https://kinowalk.hopto.org/oldclip_live
 https://kinowalk.hopto.org/bstmsc_live
 #EXTINF:-1 group-title="Музыкальные", TechnoDanceMusic
 https://kinowalk.hopto.org/technodancemusic_live
+#EXTINF:-1 group-title="Музыкальные", NEZABUDKA
+https://kinowalk.hopto.org/nezabudka_live
 #EXTINF:-1 group-title="Музыкальные", Um!
 https://kinowalk.hopto.org/umelyiretro_live
 #EXTINF:-1 group-title="Музыкальные", МузCOVERрадио
 https://kinowalk.hopto.org/muzcoverradio_live
+#EXTINF:-1 group-title="Музыкальные", MP4 Collection
+https://kinowalk.hopto.org/mp4_collection_live
 #EXTINF:-1 group-title="Музыкальные", Vostok Восток
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1 group-title="Музыкальные", Black
