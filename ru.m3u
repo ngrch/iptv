@@ -9,8 +9,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png", Россия 1 (2)
 https://stream8.cinerama.uz/1020/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png", Россия 1 (3)
-https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png", Россия 1 (4)
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
@@ -82,8 +80,6 @@ https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ (2)
 https://stream8.cinerama.uz/1200/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ (3)
-https://s7.merlive.am/muztv/index.m3u8
 
 #EXTINF:-1 group-title="Основные (региональные)" tvg-id="pervy-mn1" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png", Первый -1
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
@@ -254,8 +250,6 @@ https://stream8.cinerama.uz/1054/index.m3u8
 http://185.76.10.53:8080/srv5/dom_kino_premium/playlist.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
 #EXTINF:-1 group-title="Кино" tvg-id="kinokomedia" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png", Кинокомедия
 https://stream8.cinerama.uz/1232/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="kinokomedia" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png", Кинокомедия (2)
-http://176.118.197.101/Kinokomediya/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000
 https://stream8.cinerama.uz/1058/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="tv1000-russkoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/viju_russkoe.png", Viju TV1000 Русское
@@ -273,27 +267,19 @@ https://stream8.cinerama.uz/1207/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinoxit-int" tvg-logo="https://ngrch.github.io/iptv/logos/kinohit.png", Кинохит
 https://stream8.cinerama.uz/1055/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="cinema-ru" tvg-logo="https://ngrch.github.io/iptv/logos/cinema.png", Cinema
-http://176.118.197.101/Cinema/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="cinema-ru" tvg-logo="https://ngrch.github.io/iptv/logos/cinema.png", Cinema (2)
 https://stream8.cinerama.uz/1227/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png", Мужское кино
 https://stream8.cinerama.uz/1237/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png", Мужское кино (2)
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
-#EXTINF:-1 group-title="Кино", Кино ТВ
-http://176.118.197.101/KinoTvHD/index.m3u8
 #EXTINF:-1 group-title="Кино", OVAA
 http://tv.tuva.ru/ovaa/index.m3u8
 #EXTINF:-1 group-title="Кино", Viju+ Premiere
 https://stream8.cinerama.uz/1056/index.m3u8
 #EXTINF:-1 group-title="Кино", Viju+ Comedy
 https://stream8.cinerama.uz/1061/index.m3u8
-#EXTINF:-1 group-title="Кино", Комедия
-http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 group-title="Кино", Киномикс
 https://stream8.cinerama.uz/1233/index.m3u8
-#EXTINF:-1 group-title="Кино", Киномикс (2)
-http://176.118.197.101/Kinomix/index.m3u8
 #EXTINF:-1 group-title="Кино", Киносвидание
 https://stream8.cinerama.uz/1203/index.m3u8
 #EXTINF:-1 group-title="Кино", Киносемья
@@ -306,28 +292,16 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино", Родное кино
 https://stream8.cinerama.uz/1052/index.m3u8
-#EXTINF:-1 group-title="Кино", Родное кино (2)
-http://176.118.197.101/RodnoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино", Наше новое кино
 https://stream8.cinerama.uz/1051/index.m3u8
 #EXTINF:-1 group-title="Кино", Кинопоказ
 https://stream8.cinerama.uz/1057/index.m3u8
-#EXTINF:-1 group-title="Кино", Кинопоказ (2)
-http://176.118.197.101/Kinopokaz/index.m3u8
-#EXTINF:-1 group-title="Кино", Любимое кино
-http://176.118.197.101/LubimoeKino/index.m3u8
-#EXTINF:-1 group-title="Кино", Любимое кино (2)
-https://s7.merlive.am/lubimoekino/index.m3u8
 #EXTINF:-1 group-title="Кино", Hollywood
 https://stream8.cinerama.uz/1443/index.m3u8
-#EXTINF:-1 group-title="Кино", Иллюзион+
-http://176.118.197.101/Illuzion+/index.m3u8
 #EXTINF:-1 group-title="Кино", Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 group-title="Кино", Индийское кино
 https://stream8.cinerama.uz/1060/index.m3u8
-#EXTINF:-1 group-title="Кино", Еврокино
-http://176.118.197.101/Evrokino/index.m3u8
 #EXTINF:-1 group-title="Кино", Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино", Bollywood
@@ -344,8 +318,6 @@ https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия
 https://stream8.cinerama.uz/1235/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия (2)
-http://176.118.197.101/Kinoseria/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png", НТВ Хит
 https://cdn.ntv.ru/th_hit/index.m3u8
 #EXTINF:-1 group-title="Кино", Дорама
@@ -354,8 +326,6 @@ https://stream8.cinerama.uz/1273/index.m3u8
 https://stream8.cinerama.uz/1035/index.m3u8
 #EXTINF:-1 group-title="Кино", Viju+ Serial
 https://stream8.cinerama.uz/1224/index.m3u8
-#EXTINF:-1 group-title="Кино", Start Air
-http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 group-title="Кино", НТВ Сериал
 https://cdn.ntv.ru/th_serial/index.m3u8
 #EXTINF:-1 group-title="Кино", Star Cinema
@@ -373,8 +343,6 @@ http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="istoria" tvg-logo="https://ngrch.github.io/iptv/logos/istoriya.png", История
 https://stream8.cinerama.uz/1266/index.m3u8
 #EXTINF:-1 group-title="Кино", Ретро
-http://176.118.197.101/Retro/index.m3u8
-#EXTINF:-1 group-title="Кино", Ретро (2)
 https://stream8.cinerama.uz/1047/index.m3u8
 #EXTINF:-1 group-title="Кино", 365 дней
 https://stream8.cinerama.uz/1242/index.m3u8
@@ -384,8 +352,8 @@ https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xn
 https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017&scheme=https
 #EXTINF:-1 group-title="Кино", Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
-#EXTINF:-1 group-title="Кино" tvg-id="nst" tvg-logo="https://ngrch.github.io/iptv/logos/nst.png", НСТ
-http://176.118.197.101/HCT/index.m3u8
+#EXTINF:-1 group-title="Кино", TV Pro
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 
 #EXTINF:-1 group-title="Путешествия" tvg-id="viasat-explore" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png", Viju Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
@@ -472,8 +440,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 #EXTINF:-1 group-title="Развлекательные", Продвижение (2)
 https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные", Ностальгия
-http://176.118.197.101/Nostalgiya/index.m3u8
 #EXTINF:-1 group-title="Развлекательные", Твоё ТВ
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 group-title="Развлекательные", Твоё ТВ Юмор
@@ -548,8 +514,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="mult" tvg-logo="https://ngrch.github.io/iptv/logos/mult.png", Мульт
 https://stream8.cinerama.uz/1246/index.m3u8
-#EXTINF:-1 group-title="Детские", Детский мир
-https://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 group-title="Детские", Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 group-title="Детские", Мультфильмы
@@ -558,8 +522,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
 https://stream8.cinerama.uz/1437/index.m3u8
 #EXTINF:-1 group-title="Детские", Мама
 https://stream8.cinerama.uz/1244/index.m3u8
-#EXTINF:-1 group-title="Детские", Мама (2)
-https://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1 group-title="Детские", Ducktv
 https://stream8.cinerama.uz/1271/index.m3u8
 #EXTINF:-1 group-title="Детские", Ducktv (2)
@@ -1682,6 +1644,8 @@ https://stream8.cinerama.uz/1408/index.m3u8
 https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Рика | Казахстан
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Региональные", КТК | Казахстан
+https://wz-kt.ktk.kz/ktklive/smil:ktk-live/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Таврия | Херсонская область
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
 #EXTINF:-1 group-title="Региональные", За! | Запорожская область
