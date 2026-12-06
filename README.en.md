@@ -1,10 +1,5 @@
 [Русский](README.md) | **English**
 
-> [!TIP]
-> The repository is now over a year old, and throughout its existence, no one has ever provided any financial support. While I am grateful to everyone for their engagement and stars, this project represents many hours of work, as everything is verified manually, so I would truly appreciate even a small contribution for my efforts. The names of those who provide support will be added to a dedicated section at the end of the readme. Thank you!
-> 
-> You can support via [donationalerts](https://dalink.to/ngrch).
-
 # Russian IPTV playlist
 A collection of publicly available Russian IPTV channels compiled from various sources into one playlist.
 
