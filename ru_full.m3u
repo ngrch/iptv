@@ -242,24 +242,12 @@ https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinokomedia" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png", Кинокомедия
-https://stream8.cinerama.uz/1232/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinopremiera-hd" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png", Кинопремьера
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinopremiera-int" tvg-logo="https://ngrch.github.io/iptv/logos/kinopremiera.png", Кинопремьера International
-https://stream8.cinerama.uz/1207/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinoxit-int" tvg-logo="https://ngrch.github.io/iptv/logos/kinohit.png", Кинохит
-https://stream8.cinerama.uz/1055/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="cinema-ru" tvg-logo="https://ngrch.github.io/iptv/logos/cinema.png", Cinema
-https://stream8.cinerama.uz/1227/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="muzhskoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/muzhskoe.png", Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", OVAA
 http://tv.tuva.ru/ovaa/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Киномикс
-https://stream8.cinerama.uz/1233/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Киносвидание
-https://stream8.cinerama.uz/1203/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киносемья
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киноман
@@ -268,40 +256,24 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Кинопоказ
-https://stream8.cinerama.uz/1057/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Родное кино
-https://stream8.cinerama.uz/1052/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Наше новое кино
-https://stream8.cinerama.uz/1051/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Hollywood
-https://stream8.cinerama.uz/1443/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Индийское кино
-https://stream8.cinerama.uz/1060/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Индийские фильмы
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы", Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Bollywood
-https://stream8.cinerama.uz/1444/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Техно 24 Т24
-https://stream8.cinerama.uz/1037/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Арсенал
-https://stream8.cinerama.uz/1414/index.m3u8
+http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Арт
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Классика Кино
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Классика Кино (2)
 https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="kinoseria" tvg-logo="https://ngrch.github.io/iptv/logos/kinoseria.png", Киносерия
-https://stream8.cinerama.uz/1235/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="ntv-xit" tvg-logo="https://ngrch.github.io/iptv/logos/ntv_hit.png", НТВ Хит
 https://cdn.ntv.ru/th_hit/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Дорама
-https://stream8.cinerama.uz/1273/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Телекафе
-https://stream8.cinerama.uz/1035/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Дорамы
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы", НТВ Сериал
 https://cdn.ntv.ru/th_serial/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Star Cinema
@@ -310,12 +282,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-0 group-title="Кино и сериалы", Скорая помощь
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1 group-title="Кино и сериалы" tvg-id="istoria" tvg-logo="https://ngrch.github.io/iptv/logos/istoriya.png", История
-https://stream8.cinerama.uz/1266/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", Ретро
-https://stream8.cinerama.uz/1047/index.m3u8
-#EXTINF:-1 group-title="Кино и сериалы", 365 дней
-https://stream8.cinerama.uz/1242/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Наше Аниме
 https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=xnLCaCP1x_dY6PgDuaR9wg&e=2095679016&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы", Ретро Аниме
@@ -389,8 +355,6 @@ https://tvoetv.space/tvoetv/index.m3u8
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 #EXTINF:-1 group-title="Развлекательные", TLC
 https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=ucSu7Uff-i2jssTWTRbRCQ&e=2095765954&scheme=https
-#EXTINF:-1 group-title="Развлекательные", Сарафан
-https://stream8.cinerama.uz/1249/index.m3u8
 #EXTINF:-1 group-title="Развлекательные", Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 group-title="Развлекательные", Тео ТВ
@@ -403,8 +367,6 @@ https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные", RuTube
 https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=19aj8QGD4k9FmvT-D25zMA&e=2095765942&scheme=https
-#EXTINF:-1 group-title="Развлекательные", Инсайт
-https://stream8.cinerama.uz/1416/index.m3u8
 #EXTINF:-0 group-title="Развлекательные", Ты супер!
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Развлекательные", Смотрим
@@ -448,40 +410,14 @@ http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Полет
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
-#EXTINF:-1 group-title="Познавательные", National Geographic
-https://stream8.cinerama.uz/1041/index.m3u8
-#EXTINF:-1 group-title="Познавательные", National Geographic Wild
-https://stream8.cinerama.uz/1042/index.m3u8
-#EXTINF:-1 group-title="Познавательные", ZooПарк Зоопарк
-https://stream8.cinerama.uz/1417/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Живая Планета
-https://stream8.cinerama.uz/1250/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Живая природа
-https://stream8.cinerama.uz/1411/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Animal Planet
-https://stream8.cinerama.uz/1043/index.m3u8
-#EXTINF:-1 group-title="Познавательные", В мире животных
-https://stream8.cinerama.uz/1404/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Домашние Животные
-https://stream8.cinerama.uz/1426/index.m3u8
 #EXTINF:-1 group-title="Познавательные", 555 Hunt Fishing TV
 http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные", Дикая охота
-https://stream8.cinerama.uz/1412/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Охотник и рыболов
-https://stream8.cinerama.uz/1413/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Охотник и рыболов Int.
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
 #EXTINF:-1 group-title="Познавательные", Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Дикий
-https://stream8.cinerama.uz/1230/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Авто Плюс
-https://stream8.cinerama.uz/1036/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Авто 24
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1 group-title="Познавательные", Драйв
-https://stream8.cinerama.uz/1421/index.m3u8
 #EXTINF:-1 group-title="Познавательные", НТВ Стиль жизни
 https://cdn.ntv.ru/th_style/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Аква
@@ -494,44 +430,24 @@ https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
 https://origin5.mediacdn.ru/live/brics/index.m3u8
 #EXTINF:-1 group-title="Познавательные", BRICS (3)
 http://185.23.80.23:8080/TVBRICS/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Усадьба
-https://stream8.cinerama.uz/1427/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Загородная жизнь
 http://185.57.68.33/40/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Загородный
-https://stream8.cinerama.uz/1044/index.m3u8
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=nNi6Vi3LAzZ-WDqSK3z29g&e=2096890201&scheme=https
 #EXTINF:-1 group-title="Познавательные", Univer Универ
 http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные", Univer Универ (2)
 http://cdn.universmotri.ru/live/univer.sdp_1080p/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные", Наука
-https://stream8.cinerama.uz/1248/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Просвещение
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Da Vinci
-https://stream8.cinerama.uz/1231/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Вопросы и ответы
-https://stream8.cinerama.uz/1429/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Первый космический
-https://stream8.cinerama.uz/1415/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Nano Нано
 http://185.23.80.23:8080/NANO_HD/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Кухня
-https://stream8.cinerama.uz/1236/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Kulinar
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Здоровое
-https://stream8.cinerama.uz/1428/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Тонус
 http://194.143.148.28/Mir24/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Живи!
-https://stream8.cinerama.uz/1419/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Доктор
-https://stream8.cinerama.uz/1409/index.m3u8
-#EXTINF:-1 group-title="Познавательные", Живи активно
-https://stream8.cinerama.uz/1405/index.m3u8
 
 #EXTINF:-1 group-title="Информационные" tvg-id="moskva-24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png", Москва 24 М24
 https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
