@@ -455,20 +455,12 @@ http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 group-title="Детские", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 
-#EXTINF:-1 group-title="Спортивные", Матч! Планета
-https://stream8.cinerama.uz/1243/index.m3u8
 #EXTINF:-1 group-title="Спортивные", Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 group-title="Спортивные", Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462&scheme=https
 #EXTINF:-1 group-title="Спортивные", Eurosport 1
 http://178.134.1.158:8081/eurosport/index.m3u8
-#EXTINF:-1 group-title="Спортивные", Eurosport 2
-https://stream8.cinerama.uz/1452/index.m3u8
-#EXTINF:-1 group-title="Спортивные", Setanta Sports 1
-https://stream8.cinerama.uz/1263/index.m3u8
-#EXTINF:-1 group-title="Спортивные", Setanta Sports 2
-https://stream8.cinerama.uz/1264/index.m3u8
 #EXTINF:-1 group-title="Спортивные", Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8
 #EXTINF:-1 group-title="Спортивные", Старт Баскет
@@ -479,12 +471,8 @@ https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Спортивные", MMA
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 group-title="Спортивные", КХЛ KHL 
-https://stream8.cinerama.uz/1422/index.m3u8
 #EXTINF:-1 group-title="Спортивные", Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
-#EXTINF:-1 group-title="Спортивные", Trace Sport Stars
-https://stream8.cinerama.uz/1274/index.m3u8
 #EXTINF:-1 group-title="Спортивные", WWE
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
 
@@ -1371,10 +1359,6 @@ https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
 #EXTINF:-1 group-title="Региональные", Qazaqstan | Казахстан
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
-#EXTINF:-1 group-title="Региональные", JTV | Казахстан
-https://stream8.cinerama.uz/1488/index.m3u8
-#EXTINF:-1 group-title="Региональные", Хабар 24 | Казахстан
-https://stream8.cinerama.uz/1408/index.m3u8
 #EXTINF:-1 group-title="Региональные", Новое | Казахстан
 https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
 #EXTINF:-1 group-title="Региональные", Рика | Казахстан
