@@ -379,8 +379,6 @@ https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="Информационные", ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
-#EXTINF:-1 group-title="Информационные", CNN
-https://stream8.cinerama.uz/1259/index.m3u8
 #EXTINF:-1 group-title="Информационные", RT News
 http://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 #EXTINF:-1 group-title="Информационные", 360
@@ -411,8 +409,6 @@ https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vb
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8
 #EXTINF:-1 group-title="Информационные", НТВ Право
 https://cdn.ntv.ru/th_pravo/index.m3u8
-#EXTINF:-1 group-title="Информационные", NHK World
-https://stream8.cinerama.uz/1449/index.m3u8
 #EXTINF:-1 group-title="Информационные", Про бизнес
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/index.m3u8
 #EXTINF:-1 group-title="Информационные", Магнат
@@ -434,52 +430,28 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
 #EXTINF:-1 group-title="Детские" tvg-id="solnce-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
-#EXTINF:-1 group-title="Детские" tvg-id="mult" tvg-logo="https://ngrch.github.io/iptv/logos/mult.png", Мульт
-https://stream8.cinerama.uz/1246/index.m3u8
 #EXTINF:-1 group-title="Детские", Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 group-title="Детские", Мультфильмы
 https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
-#EXTINF:-1 group-title="Детские", СТС Kids
-https://stream8.cinerama.uz/1437/index.m3u8
-#EXTINF:-1 group-title="Детские", Мама
-https://stream8.cinerama.uz/1244/index.m3u8
 #EXTINF:-1 group-title="Детские", Ducktv
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="Детские", NickToons
-https://stream8.cinerama.uz/1502/index.m3u8
-#EXTINF:-1 group-title="Детские", Nickelodeon
-https://stream8.cinerama.uz/1500/index.m3u8
 #EXTINF:-1 group-title="Детские", Смайл
-https://stream8.cinerama.uz/1425/index.m3u8
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043&scheme=https
 #EXTINF:-1 group-title="Детские", Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468&scheme=https
 #EXTINF:-1 group-title="Детские", Шаян
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 group-title="Детские", Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 group-title="Детские", Мультиландия
-https://stream8.cinerama.uz/1440/index.m3u8
 #EXTINF:-1 group-title="Детские", Мультимания
 https://venera.movify.tv/Multimania_16_9/index.m3u8
 #EXTINF:-1 group-title="Детские", NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1 group-title="Детские", Рыжий
-https://stream8.cinerama.uz/1407/index.m3u8
 #EXTINF:-1 group-title="Детские", Союзмультфильмы
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 group-title="Детские", Тооку
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 group-title="Детские", Уникум
-https://stream8.cinerama.uz/1033/index.m3u8
-#EXTINF:-1 group-title="Детские", В гостях у сказки
-https://stream8.cinerama.uz/1270/index.m3u8
-#EXTINF:-1 group-title="Детские", Tiji
-https://stream8.cinerama.uz/1441/index.m3u8
-#EXTINF:-1 group-title="Детские", Gulli Girl
-https://stream8.cinerama.uz/1445/index.m3u8
-#EXTINF:-1 group-title="Детские", Капитан Фантастика
-https://stream8.cinerama.uz/1406/index.m3u8
 #EXTINF:-1 group-title="Детские", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 
@@ -756,6 +728,199 @@ https://cityeden.catcast.tv/content/47519/index.m3u8
 https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 group-title="Кинозалы Catcast", Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
+
+#EXTINF:-1 group-title="Кинозалы Antenna", Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Детское
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Сваты
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", История
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Комедии
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Монстры и зомбы
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Мультфильмы
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Немецкое
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Новогоднее
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Подростковое
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Ретро
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Шпионское
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Скандинавское
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Российское
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Советское
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Турецкое
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Индийское
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Корейское
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Японское
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Супергерои
+https://live.antenna-tv.com/supergeroi/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Женское
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Мелодрамы
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Мюзиклы
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Детектив
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Малыши
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Мир
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Мульт
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Наука
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Новинки
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Родное
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Советское
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Триллер
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Ужасы
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Военное
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Кино
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Комедия
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Мелодрама
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Фантастика
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Приключения
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Артхаус
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Аниме
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Болливуд
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Турция
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Семья
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Док
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР История
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1 group-title="Кинозалы Antenna", КАДР Природа
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
 
 #EXTINF:-1 group-title="Религиозные", Союз
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
