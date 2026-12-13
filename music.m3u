@@ -1,11 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Музыкальные" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ (2)
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=v8lOoLHUTwykP10TLRNiyg&e=2091485617&scheme=https
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ (3)
-https://stream8.cinerama.uz/1202/index.m3u8
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA
 #EXTINF:-1 group-title="Музыкальные", FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", FON Music (2)
@@ -30,8 +26,6 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", TMF RUS
 https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Музыка Первого
-https://stream8.cinerama.uz/1201/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Первый музыкальный
 http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 group-title="Музыкальные", Retro Music
@@ -80,14 +74,10 @@ https://lifecam.sigma-ktv.ru/ctv/index.m3u8
 https://lifecam.sigma-ktv.ru/eshche/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Музыка Live
-https://stream8.cinerama.uz/1238/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Туган Тел
-https://stream8.cinerama.uz/1261/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", TVM3
 https://edge15.vedge.infomaniak.com/livecast/tvm3/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", VIVA
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287&scheme=https
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287
 #EXTINF:-1 group-title="Музыкальные", Mezzo
 http://live-3.otcnet.ru/Mezzo/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Музыка 1
@@ -164,8 +154,6 @@ http://edge11.vedge.infomaniak.com/livecast/ik:bblackafrica/chunklist.m3u8
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackcaribbean/chunklist.m3u8
 #EXTINF:-1 group-title="Музыкальные", Bblack! Classic
 http://edge11.vedge.infomaniak.com/livecast/ik:bblackclassik/chunklist.m3u8
-#EXTINF:-1 group-title="Музыкальные", BIZ Music
-https://stream8.cinerama.uz/1212/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Energy TV DJ
 https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Energy TV Music
@@ -204,8 +192,6 @@ https://hls.vantagetv.ee/vrock_stream/index.m3u8
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Galaxy
 https://livestream.galaxytv.ug/jikonkone/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Makon
-https://stream8.cinerama.uz/1497/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные", RetroMusic
