@@ -1,7 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="Музыкальные" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA
 #EXTINF:-1 group-title="Музыкальные", FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", FON Music (2)
@@ -76,8 +74,6 @@ https://lifecam.sigma-ktv.ru/eshche/index.m3u8
 http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", TVM3
 https://edge15.vedge.infomaniak.com/livecast/tvm3/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", VIVA
-https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287
 #EXTINF:-1 group-title="Музыкальные", Mezzo
 http://live-3.otcnet.ru/Mezzo/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Музыка 1
@@ -232,6 +228,61 @@ https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
 #EXTINF:-1 group-title="Музыкальные", Dance TV Algorhythm
 https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+
+#EXTINF:-1 group-title="Музыкальные Rutube" tvg-logo="https://ngrch.github.io/iptv/logos/ru_tv.png", RU.TV РУ.ТВ
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA
+#EXTINF:-1 group-title="Музыкальные Rutube", МузТВ
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=7gQ80EDlmsgXiiGgJ1sUSg&e=2097192877
+#EXTINF:-1 group-title="Музыкальные Rutube", МузСоюз
+https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=26qwjkNpgq6qh4PE6rkB2A&e=2097192879
+#EXTINF:-1 group-title="Музыкальные Rutube", VIVA
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=MeP9OJ5c-c4A5f73twBJ3g&e=2075372287
+#EXTINF:-1 group-title="Музыкальные Rutube", Таврия
+https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=zuK80kfbeD6VnAtPkEe3qw&e=2097192849
+#EXTINF:-1 group-title="Музыкальные Rutube", Музыкальные клипы
+https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=yD8z7PMYZpw_Vmq7Csnk1A&e=2097192875
+#EXTINF:-1 group-title="Музыкальные Rutube", Смотри
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=VPDnqFxViU_MBBChUm26uA&e=2097192875
+#EXTINF:-1 group-title="Музыкальные Rutube", Kronehit
+https://bl.rutube.ru/livestream/bc1b811349f526188c839d377913e16a/index.m3u8?s=PaR4wzeSpE8eh6g26qFGcA&e=2097192876
+#EXTINF:-1 group-title="Музыкальные Rutube", Activa
+https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=yEUqdsWL271l2YV8YRpwUQ&e=2097192876
+#EXTINF:-1 group-title="Музыкальные Rutube", FON Music ТНТ
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=iU4YXy-AbJlY1AzOMQaHRA&e=2097192877
+#EXTINF:-1 group-title="Музыкальные Rutube", ММТВ
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=y__ahKC35tDVe8gYuKdScw&e=2097192877
+#EXTINF:-1 group-title="Музыкальные Rutube", Now Rock
+https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=EHPYnu-tHAHaZ8Q0Mt8eIQ&e=2097192878
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Супердискотека 90х
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=ZRNZwWe2g3iBYIhmwRB4Ew&e=2097192879
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Big Hits
+https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=eMqx0DEXdw9mJs6b-8rFTw&e=2097192879
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Rock
+https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=jbMjb0y_TvPPOLVznnzMbg&e=2097192880
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Dance
+https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=8StxhXUFahEZTjhXFxOzWg&e=2097192880
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Russian Hits
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=2N-GVQLxrgun3Tq-9KpW7Q&e=2097192880
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Гоп
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=liMqFY6CjJpx1A66pqfLNw&e=2097192881
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Megamix
+https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=GcCJcDEvJ6GgwY-MvvGlIw&e=2097192881
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Russian Mix
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=UeclMkCt9HOa_cbwAbgWew&e=2097192882
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Deep
+https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=OEsytt6ueCXrZ4LPjLYpVw&e=2097192882
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Phonk
+https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=ngSunbHf2BnjMdtyxtPtFA&e=2097192882
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Chill House
+https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=kBrEiFuDR2CtZgEs5NqeTg&e=2097192883
+#EXTINF:-1 group-title="Музыкальные Rutube", Record DNB
+https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=utHy6i3l7_qSRerehbWFKw&e=2097192883
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Chill-Out
+https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=gTnOIEcCMKNi4fcsdQyI7A&e=2097192884
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Techno
+https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=Kg-KWost8LOtHXj4Z-r0Yw&e=2097192884
+#EXTINF:-1 group-title="Музыкальные Rutube", Record Trance
+https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=GVRskgERTID6DUpdg2XaIg&e=2097192884
 
 #EXTINF:-1 group-title="Радио", Шансон
 https://chanson.hostingradio.ru:8041/chanson256.mp3
