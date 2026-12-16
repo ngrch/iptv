@@ -1,7 +1,7 @@
 [Русский](README.md) | **English**
 
 > [!TIP]
-> The repository is now over a year old, and throughout its existence, no one has ever provided any financial support. While I am grateful to everyone for their engagement and stars, this project represents many hours of work, as everything is verified manually, so I would truly appreciate even a small contribution for my efforts. The names of those who provide support will be added to a dedicated section at the end of the readme. Thank you!
+> While I am grateful to everyone for their engagement and stars, this project represents many hours of work, as everything is verified manually, so I would truly appreciate even a small contribution for my efforts. The names of those who provide support will be added to a dedicated section at the end of the readme. A huge thank you to everyone who provides financial support! The project exists solely thanks to you!
 > 
 > You can support via [donationalerts](https://dalink.to/ngrch).
 
@@ -22,10 +22,6 @@ Copy the link to the playlist and paste it into any IPTV player.
 * Music and Radio
   ```
   https://ngrch.github.io/iptv/music.m3u
-  ```
-* Cartoons
-  ```
-  https://ngrch.github.io/iptv/cartoons.m3u
   ```
 
 ## Sources
