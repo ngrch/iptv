@@ -1,5 +1,8 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG_LITE"
 
+#EXTINF:-1 group-title="Поддержка", Поддержи плейлист на dalink.to/ngrch
+https://ngrch.github.io/iptv/donate.mp4
+
 #EXTINF:-1 group-title="Основные" tvg-id="pervy" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png", Первый
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="pervy-mn1" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png", Первый -1
@@ -309,7 +312,7 @@ https://cdn.ntv.ru/unknown_russia/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Открытый мир
 https://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Конгресс
-http://live-3.otcnet.ru/congresstv/index.m3u8
+https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Terra Incognita
 https://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 group-title="Познавательные", Большая Азия
