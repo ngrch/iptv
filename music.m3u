@@ -22,16 +22,12 @@ https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Музыка 2 International
 https://kino-1.catcast.tv/content/37742/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", TMF RUS
-https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Первый музыкальный
 http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 group-title="Музыкальные", Retro Music
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные", Bridge
 https://tv.streams.baikal-telecom.net/RT_DOC/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Bridge Deluxe
-http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные", Новое Радио
@@ -68,7 +64,7 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_MAIDAN/variant.m3u8
 https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 #EXTINF:-1 group-title="Музыкальные", Сигма | ЯНАО
 https://lifecam.sigma-ktv.ru/ctv/index.m3u8
-#EXTINF:-1 group-title="Музыкальные", Сигма КТВ| ЯНАО
+#EXTINF:-1 group-title="Музыкальные", Сигма КТВ | ЯНАО
 https://lifecam.sigma-ktv.ru/eshche/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
@@ -114,8 +110,6 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 http://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Company
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist_slita.m3u8
-#EXTINF:-1 group-title="Музыкальные", Super Six
-https://5db313b643fd8.streamlock.net:443/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 group-title="Музыкальные", Afrobeats
 https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Karolina
@@ -156,8 +150,6 @@ https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/index.m3u8
 https://59ec5453559f0.streamlock.net/energytvmusic/smil:VIVALIVETV/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Fun Radio
 https://edge15.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 group-title="Музыкальные", Wording Radio
-http://tv02.zas.media:1935/wordingtv/wordingtv/index.m3u8
 #EXTINF:-1 group-title="Музыкальные", Impact
 https://online.tvimpact.live/hls/dancetv.m3u8
 #EXTINF:-1 group-title="Музыкальные", Mix
