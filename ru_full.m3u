@@ -216,6 +216,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
 
 #EXTINF:-1 group-title="Основные" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 group-title="Основные" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ (2)
+http://185.121.1.163:8083/MUZTV/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="muztv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ +2
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="muztv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", Муз ТВ +4
@@ -233,14 +235,20 @@ https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="domkino" tvg-logo="https://ngrch.github.io/iptv/logos/dom_kino.png", Дом Кино
 https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="domkino" tvg-logo="https://ngrch.github.io/iptv/logos/dom_kino.png", Дом Кино (2)
+http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000" tvg-logo="https://ngrch.github.io/iptv/logos/viju_tv1000.png", Viju TV1000 (2)
 http://217.11.177.56/streams/media/tv1000_720x576/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000-russkoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/viju_russkoe.png", Viju TV1000 Русское
 https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000-russkoe-kino" tvg-logo="https://ngrch.github.io/iptv/logos/viju_russkoe.png", Viju TV1000 Русское (2)
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000-action" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png", Viju TV1000 Action
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1 group-title="Кино и сериалы" tvg-id="tv1000-action" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png", Viju TV1000 Action (2)
+http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-nature" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png", Viju Nature
 https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-id="viasat-history" tvg-logo="https://ngrch.github.io/iptv/logos/viju_history.png", Viju History
@@ -259,6 +267,18 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Все ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/sovetskoe-kino.png", Советское кино
@@ -391,6 +411,8 @@ http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/avto-24.png", Авто 24
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/avto-24.png", Авто 24 (2)
+http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/ntv-stil-zhizni.png", НТВ Стиль жизни
 https://cdn.ntv.ru/th_style/index.m3u8
 #EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/akva.png", Аква
