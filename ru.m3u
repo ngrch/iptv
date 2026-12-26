@@ -213,6 +213,18 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png", Киносезон
 https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="Кино и сериалы", Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 group-title="Кино и сериалы" tvg-logo="https://ngrch.github.io/iptv/logos/sovetskoe-kino.png", Советское кино
